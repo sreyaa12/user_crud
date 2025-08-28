@@ -23,7 +23,7 @@ export default function EditUser() {
     })
       .then((res) => res.json())
       .then(() => {
-        alert("User updated (fake, doesn’t persist!)");
+        alert("User updated");
         navigate("/");
       });
   };

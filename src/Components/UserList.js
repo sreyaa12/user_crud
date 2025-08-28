@@ -18,7 +18,7 @@ export default function UserList() {
     fetch(`https://jsonplaceholder.typicode.com/users/${id}`, {
       method: "DELETE",
     }).then(() => {
-      alert("User deleted (fake, doesn’t persist!)");
+      alert("User deleted ");
       setUsers(users.filter((u) => u.id !== id));
     });
   };

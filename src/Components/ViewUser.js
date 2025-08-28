@@ -20,7 +20,7 @@ export default function ViewUser() {
       <p><b>Email:</b> {user.email}</p>
       <p><b>Phone:</b> {user.phone}</p>
       <p><b>Location:</b> {user.location}</p>
-      <Link to="/" className="btn btn-secondary">⬅ Back</Link>
+      <Link to="/" className="btn btn-secondary"> Back</Link>
     </div>
   );
 }

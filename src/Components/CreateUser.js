@@ -16,7 +16,7 @@ export default function CreateUser() {
     })
       .then((res) => res.json())
       .then(() => {
-        alert("User created (fake, doesn’t persist!)");
+        alert("User created ");
         navigate("/");
       });
   };
