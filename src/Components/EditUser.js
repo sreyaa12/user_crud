@@ -35,8 +35,8 @@ export default function EditUser() {
         <input name="name" value={form.name} onChange={handleChange} className="form-control mb-2"/>
         <input name="email" value={form.email} onChange={handleChange} className="form-control mb-2"/>
         <input name="phone" value={form.phone} onChange={handleChange} className="form-control mb-2"/>
-        <input name="location" value={form.location} onChange={handleChange} className="form-control mb-2"/>
-
+        <input name="street" value={form.location} onChange={handleChange} className="form-control mb-2"/>
+        <input name="city" value={form.city} onChange={handleChange} className="form-control mb-2"/>
         <button className="btn btn-success">Update</button>
       </form>
     </div>
